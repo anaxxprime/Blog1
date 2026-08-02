@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+:root { --background: #fbfbfc; --foreground: #111113; --ring: #a1a1aa; }
+.dark { --background: #09090b; --foreground: #fafafa; --ring: #3f3f46; }
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--background); color: var(--foreground); }
+::selection { background: #18181b; color: white; }
+.dark ::selection { background: white; color: #18181b; }
+.prose :where(h2,h3) { scroll-margin-top: 7rem; }
+.line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.text-balance { text-wrap: balance; }
+.text-pretty { text-wrap: pretty; }

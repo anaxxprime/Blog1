@@ -1,0 +1,3 @@
+import type { MetadataRoute } from "next";
+import { getArticles, getCategories } from "@/lib/data";
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> { const base=process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"; const [articles,cats]=await Promise.all([getArticles(), getCategories()]); return ["","/categories","/search","/about","/contact","/privacy","/terms"].map(p=>({url:`${base}${p}`, lastModified:new Date()})).concat(articles.map(a=>({url:`${base}/articles/${a.slug}`, lastModified:new Date(a.updatedAt ?? a.publishedAt ?? Date.now())})), cats.map(c=>({url:`${base}/categories/${c.slug}`, lastModified:new Date()}))); }

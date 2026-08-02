@@ -1,0 +1,3 @@
+import { Card } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+export default function Page(){ return <div><div className="flex flex-wrap items-center justify-between gap-4"><div><h1 className="text-3xl font-semibold tracking-tight">Comments</h1><p className="mt-1 text-zinc-600 dark:text-zinc-400">Moderate comments, replies, and reports.</p></div><Button>New</Button></div><Card className="mt-8 p-6"><p className="text-sm leading-6 text-zinc-600 dark:text-zinc-400">Production module scaffold. Connect this table/form UI to the Supabase tables and RLS policies included in <code>supabase/schema.sql</code>. The architecture keeps UI, data access, and permissions separated for future multi-author support.</p></Card></div>; }

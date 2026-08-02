@@ -1,0 +1,2 @@
+import { Container } from "@/components/layout/container";
+export default function PrivacyPage(){ return <Container className="prose prose-zinc py-14 dark:prose-invert"><h1>Privacy Policy</h1><p>This editable legal page explains how Study with Anaxx collects, stores, and protects account, comment, analytics, and contact-form data.</p><p>Replace this content from the Website Settings CMS before production launch.</p></Container>; }

@@ -1,0 +1,6 @@
+import Link from "next/link";
+import { Shield } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+export default function AdminLoginPage(){ return <main className="grid min-h-screen place-items-center bg-[radial-gradient(circle_at_30%_10%,rgba(99,91,255,.16),transparent_32%)] px-4"><Card className="w-full max-w-md p-8"><div className="grid h-12 w-12 place-items-center rounded-2xl bg-zinc-950 text-white dark:bg-white dark:text-zinc-950"><Shield className="h-5 w-5"/></div><h1 className="mt-6 text-2xl font-semibold tracking-tight">Admin login</h1><p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">Separate admin entry point. Supabase Auth + profile role policies protect dashboard routes.</p><form className="mt-6 space-y-4"><Input type="email" placeholder="Admin email"/><Input type="password" placeholder="Password"/><Button type="button" className="w-full">Continue</Button><Button type="button" variant="secondary" className="w-full">Continue with Google</Button></form><p className="mt-5 text-center text-sm text-zinc-500"><Link href="/">Return to site</Link></p></Card></main>; }

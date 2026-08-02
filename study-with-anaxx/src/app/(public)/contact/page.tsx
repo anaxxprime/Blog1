@@ -1,0 +1,7 @@
+import { Mail, MapPin, Phone } from "lucide-react";
+import { Container } from "@/components/layout/container";
+import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { getSettings } from "@/lib/data";
+export default async function ContactPage(){ const s=await getSettings(); return <Container className="py-14"><div className="grid gap-8 lg:grid-cols-2"><div><h1 className="text-4xl font-semibold tracking-tight">Contact</h1><p className="mt-3 text-zinc-600 dark:text-zinc-400">Reach out for corrections, collaborations, article requests, and publishing support.</p><div className="mt-8 space-y-4 text-sm"><p className="flex gap-3"><Mail className="h-5 w-5"/>{s.contactEmail}</p>{s.contactPhone && <p className="flex gap-3"><Phone className="h-5 w-5"/>{s.contactPhone}</p>}{s.contactAddress && <p className="flex gap-3"><MapPin className="h-5 w-5"/>{s.contactAddress}</p>}</div></div><Card className="p-6"><form className="space-y-4"><Input placeholder="Your name"/><Input placeholder="Email address" type="email"/><textarea className="min-h-36 w-full rounded-2xl border border-zinc-200 bg-white p-4 text-sm outline-none focus:ring-4 focus:ring-zinc-200/60 dark:border-zinc-800 dark:bg-zinc-950 dark:focus:ring-zinc-800/60" placeholder="Message"/><Button type="button">Send message</Button></form></Card></div></Container>; }
